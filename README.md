@@ -1,2 +1,2 @@
 # conti-in-tasca.github.io
-Blog CONTI IN TASCA - Gestire soldi e risparmi in modo semplice
+CONTI IN TASCA - Il blog per capire come gestire soldi e risparmi in modo semplice.
